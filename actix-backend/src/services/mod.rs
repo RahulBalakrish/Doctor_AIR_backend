@@ -1,0 +1,19 @@
+pub mod auth_service;
+pub mod otp_service;
+pub mod user_service;
+pub mod appointment_services;
+pub mod admin_service;
+pub mod health_documents_service;
+pub mod messaging_service;
+pub mod notification_service;
+pub mod search_service;
+
+pub use admin_service::AdminService;
+pub use auth_service::AuthService;
+pub use appointment_services::AppointmentService;
+pub use health_documents_service::HealthDocumentsService;
+pub use messaging_service::MessagingService;
+pub use notification_service::NotificationService;
+pub use search_service::SearchService;
+pub use otp_service::OtpService;
+pub use user_service::UserService;
